@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_subcomponentes_imagems",
+  "info": {
+    "displayName": "Imagem",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "target": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

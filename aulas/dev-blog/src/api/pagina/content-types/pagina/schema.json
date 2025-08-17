@@ -1,0 +1,21 @@
+{
+  "kind": "collectionType",
+  "collectionName": "paginas",
+  "info": {
+    "singularName": "pagina",
+    "pluralName": "paginas",
+    "displayName": "pagina"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Conteudo": {
+      "type": "dynamiczone",
+      "components": [
+        "layout.carrosel-de-imagens"
+      ]
+    }
+  }
+}

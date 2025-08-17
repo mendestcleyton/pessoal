@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_subcomponentes_configuracao_de_sliders",
+  "info": {
+    "displayName": "Configuração de Slider",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "full_width": {
+      "type": "boolean",
+      "default": false
+    },
+    "items_desktop": {
+      "type": "integer",
+      "default": 1
+    },
+    "items_mobile": {
+      "type": "integer",
+      "default": 1
+    },
+    "arrows": {
+      "type": "enumeration",
+      "enum": [
+        "always",
+        "never",
+        "desktopOnly",
+        "mobileOnly"
+      ],
+      "default": "always"
+    },
+    "dots": {
+      "type": "enumeration",
+      "enum": [
+        "always",
+        "never",
+        "desktopOnly",
+        "mobileOnly"
+      ],
+      "default": "always"
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": false
+    },
+    "autoplay_time": {
+      "type": "integer",
+      "default": 10
+    }
+  }
+}

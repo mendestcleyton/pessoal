@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_layout_carrosel_de_imagens",
+  "info": {
+    "displayName": "Carrosel de Imagens",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "Imagem": {
+      "type": "component",
+      "repeatable": true,
+      "component": "subcomponentes.imagem",
+      "required": true
+    },
+    "Slider": {
+      "type": "component",
+      "repeatable": false,
+      "component": "subcomponentes.configuracao-de-slider",
+      "required": true
+    }
+  }
+}
